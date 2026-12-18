@@ -1,0 +1,4 @@
+Cosine instrument: 81 overlap integrals, including disjoint supports
+Full tensor checks: 80 level blocks including purification
+Capped potential: 48 spin tests. Flat interval drift 0 vs raw 0.00283604
+Screening: 35 integer budgets; a single run need not meet the bound
